@@ -37,12 +37,6 @@
       <artifactId>amqp-client</artifactId>
     </dependency>
 
-    <!-- Commons -->
-    <dependency>
-      <groupId>org.apache.httpcomponents</groupId>
-      <artifactId>httpclient</artifactId>
-    </dependency>
-
     <!-- Logging -->
     <dependency>
       <groupId>ch.qos.logback</groupId>
