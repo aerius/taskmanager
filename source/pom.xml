@@ -58,24 +58,11 @@
   </scm>
 
   <properties>
-    <httpcomponents-httpclient.version>4.5.14</httpcomponents-httpclient.version>
-
     <sonar.projectKey>aerius_taskmanager</sonar.projectKey>
 
     <aggregate.report.dir>taskmanager-report/target/site/jacoco-aggregate/jacoco.xml</aggregate.report.dir>
     <sonar.coverage.jacoco.xmlReportPaths>${basedir}/../${aggregate.report.dir}</sonar.coverage.jacoco.xmlReportPaths>
   </properties>
-
-  <dependencyManagement>
-    <dependencies>
-      <!-- Httpclient (should be replaced by httpclient5 at some point) -->
-      <dependency>
-        <groupId>org.apache.httpcomponents</groupId>
-        <artifactId>httpclient</artifactId>
-        <version>${httpcomponents-httpclient.version}</version>
-      </dependency>
-    </dependencies>
-  </dependencyManagement>
 
   <repositories>
     <repository>
